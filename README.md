@@ -1,1 +1,1 @@
-# gwas-nz
+# Home of the Kiwi
